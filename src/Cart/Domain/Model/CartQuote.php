@@ -16,7 +16,7 @@ final readonly class CartQuote
         public DeliveryMethod $deliveryMethod,
         public int $deliveryPrice,
         public ?string $gift,
-        public array $paymentAmounts,
+        public array $payments,
     ) {
     }
 

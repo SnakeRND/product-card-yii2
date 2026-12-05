@@ -30,7 +30,7 @@
         "sort-packages": true
     },
     "scripts": {
-        "serve": "php yii serve --port=8080",
+        "serve": "php yii serve 127.0.0.1:8080",
         "test": "phpunit"
     }
 }
