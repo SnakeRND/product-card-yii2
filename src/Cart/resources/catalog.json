@@ -1,0 +1,53 @@
+{
+  "sellers": {
+    "nutrition": "ООО «Спорт Формула»",
+    "merch": "ООО «Атлет Мерч»"
+  },
+  "categories": {
+    "nutrition": {
+      "visible": true,
+      "promotion": {"percent": 15, "from": "2026-11-01", "through": "2027-12-31"}
+    },
+    "protein": {"parent": "nutrition", "visible": true},
+    "merch": {
+      "visible": true,
+      "promotion": {"percent": 10, "from": "2026-11-01", "through": "2027-12-31"}
+    },
+    "archive": {
+      "visible": false,
+      "promotion": {"percent": 40, "from": "2026-11-01", "through": "2027-12-31"}
+    }
+  },
+  "products": {
+    "whey-vanilla": {
+      "name": "Сывороточный протеин · ваниль",
+      "price": 2590,
+      "seller": "nutrition",
+      "categories": ["protein", "archive"]
+    },
+    "creatine": {
+      "name": "Креатин моногидрат",
+      "price": 1290,
+      "seller": "nutrition",
+      "categories": ["nutrition"]
+    },
+    "shaker": {
+      "name": "Шейкер · 600 мл",
+      "price": 690,
+      "seller": "merch",
+      "categories": ["merch", "nutrition"]
+    },
+    "training-tee": {
+      "name": "Тренировочная футболка",
+      "price": 1890,
+      "seller": "merch",
+      "categories": ["merch"]
+    }
+  },
+  "promo_codes": {
+    "START7": {"percent": 7, "from": "2026-11-01", "through": "2027-12-31"},
+    "POWER10": {"percent": 10, "from": "2026-11-01", "through": "2027-12-31", "minimum_subtotal": 4000}
+  },
+  "delivery": {"standard": 350, "express": 650, "seller": "nutrition"},
+  "reward": {"threshold": 4500, "gift": "Пробник протеина · 30 г"}
+}
