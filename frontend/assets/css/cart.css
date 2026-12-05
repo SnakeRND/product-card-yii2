@@ -1,0 +1,29 @@
+:root {
+  color-scheme: light;
+  scrollbar-gutter: stable;
+}
+
+body {
+  @apply bg-canvas font-sans text-ink antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid #c63a00;
+  outline-offset: 3px;
+}
+
+.page-width {
+  @apply mx-auto w-full max-w-[1160px] px-4 sm:px-7;
+}
+
+.cart-panel {
+  @apply rounded-2xl border border-border bg-white p-4 sm:p-6;
+}
+
+.control-button {
+  @apply inline-flex min-h-11 items-center justify-center rounded-lg border border-border px-3 text-sm font-extrabold transition hover:border-primary hover:bg-primary-60 focus-visible:border-primary disabled:cursor-not-allowed disabled:opacity-40;
+}
+
+.money {
+  @apply whitespace-nowrap tabular-nums;
+}
